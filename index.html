@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>MetaSmile</title>
+<link rel="preload" href="assets/fonts/roboto-flex-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" type="image/webp" href="img/icon.webp">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="t"><path d="M2 2H26L19 9H9Z M2 26H26L19 19H9Z M2 2L9 9V19L2 26Z M26 2L19 9V19L26 26Z M9 9H19V19H9Z" style="fill:var(--c-bg);stroke:var(--c-line-strong);stroke-width:1"></path></g>
+    <g id="so"><path d="M9.5 9.5H18.5V18.5H9.5Z"></path></g>
+    <g id="sv"><path d="M3 2.5H25L18.6 8.6H9.4Z"></path></g>
+    <g id="sm"><path d="M2.5 3L8.6 9.4V18.6L2.5 25Z"></path></g>
+    <g id="sd"><path d="M25.5 3L19.4 9.4V18.6L25.5 25Z"></path></g>
+    <g id="tc"><rect x="0.5" y="0.5" width="27" height="27" rx="4" style="fill:none;stroke-width:2.5"></rect></g>
+    <g id="tx"><path d="M4 4L24 24M24 4L4 24" style="fill:none;stroke-width:2.2"></path></g>
+    <g id="row">
+      <use href="#t" x="0"></use><use href="#t" x="31"></use><use href="#t" x="62"></use><use href="#t" x="93"></use>
+      <use href="#t" x="124"></use><use href="#t" x="155"></use><use href="#t" x="186"></use><use href="#t" x="217"></use>
+      <use href="#t" x="254"></use><use href="#t" x="285"></use><use href="#t" x="316"></use><use href="#t" x="347"></use>
+      <use href="#t" x="378"></use><use href="#t" x="409"></use><use href="#t" x="440"></use><use href="#t" x="471"></use>
+    </g>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="MetaSmile, início"><img src="img/logo-1x.webp" srcset="img/logo-1x.webp 1x, img/logo-2x.webp 2x" width="132" height="28" alt="MetaSmile" decoding="async"></a>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="#inicio" data-nav="inicio">Início</a>
+      <a href="#app-da-clinica" data-nav="app-da-clinica">App da clínica</a>
+      
+      <a href="#imagem-e-diagnostico" data-nav="imagem-e-diagnostico">Imagem e diagnóstico</a>
+      
+    </nav>
+    <a class="btn btn-sm header-cta" href="#pedido-demo" data-demo="">Pedir demonstração</a>
+  </div>
+</header>
+
+<main class="view" id="inicio" data-view="inicio">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <h1 id="hero-title">Da marcação à consulta, ao orçamento e à conversa com o paciente.</h1>
+        <p class="lead">O MetaSmile é software para clínicas dentárias. A app da clínica trata da agenda, da consulta e do registo clínico, da faturação e das seguradoras. O CRM trata das leads e das conversas por WhatsApp, SMS e email.</p>
+        <div class="cta-row">
+          <a class="btn" href="#pedido-demo" data-demo="">Pedir demonstração</a>
+          <a class="btn btn-line" href="#um-dia-na-clinica">Ver a app da clínica</a>
+        </div>
+        
+      </div>
+      <div>
+        <div class="stage" data-hero-stage="">
+          <div class="win w-agenda" role="img" aria-label="Ecrã da agenda semanal da app da clínica, com as marcações dos quatro médicos de segunda a domingo, marcas de primeira consulta e de aniversário e um feriado municipal na sexta-feira">
+            <div class="win-bar"><span class="mark"></span><span class="crumb">Agenda</span></div>
+            <div class="crop" style="--W:2880;--H:1522;--h0:1514"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1522"><img src="img/agenda-week.webp" width="2880" height="1521" alt="" fetchpriority="high" decoding="async" style="left:0%;top:0%;width:100%;height:99.9343%"></span></div>
+          </div>
+
+          <div class="win w-appt" data-hero-appt="" role="img" aria-label="Ecrã do assistente de nova marcação, no passo da data e da hora, com o aviso de sala na capacidade máxima">
+            <div class="win-bar"><span class="crumb">Nova marcação</span></div>
+            <span class="win-shot shot-box" style="aspect-ratio:1200 / 1268"><img src="img/new-appointment-time-1x.webp" srcset="img/new-appointment-time-1x.webp 1x, img/new-appointment-time-2x.webp 2x" width="858" height="907" alt="" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span>
+          </div>
+
+          <div class="win w-consult" data-hero-consult="" role="img" aria-label="Ecrã do odontograma da paciente, com vários dentes assinalados e os filtros de diagnósticos, monitorização e procedimentos">
+            <div class="win-bar"><span class="crumb">Odontograma</span></div>
+            <div class="hero-chart"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1662"><img src="img/odontogram-1x.webp" srcset="img/odontogram-1x.webp 1x, img/odontogram-2x.webp 2x" width="1066" height="615" alt="" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div>
+          </div>
+        </div>
+        <ol class="stage-steps" aria-label="O que os ecrãs mostram">
+          <li data-step="0">Agenda da semana</li>
+          <li data-step="1">Nova marcação</li>
+          <li data-step="2">Odontograma</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-tint" id="produtos" aria-labelledby="produtos-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="produtos-title">Três perguntas, três respostas</h2>
+      <p class="lead">Quem escolhe software para uma clínica chega com uma primeira pergunta. Escolha a sua.</p>
+    </div>
+    <div class="personas">
+      <article class="persona">
+        <span class="persona-role">Receção</span>
+        <h3>Como chegam os pedidos de marcação à receção?</h3>
+        <div class="persona-body">
+        <div class="win" role="img" aria-label="Ecrã da fila de pedidos de marcação: dois pedidos de seguimento feitos pelos médicos, cada um com a data, o procedimento, uma observação para a receção e os botões para ver, editar, recusar e agendar">
+          <div class="win-bar"><span class="crumb">Pedidos de marcação</span></div>
+          <div class="win-fit" style="--ch:135.875px;--fw:calc(var(--ch) * 1724 / 712)"><div class="crop" style="--W:2880;--H:1666;--x0:232;--y0:536;--w0:1724;--h0:712"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1666"><img src="img/booking-requests.webp" width="2880" height="1666" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+        </div>
+        <ul class="ticks">
+          <li><strong>Fila de pedidos de marcação:</strong> o paciente, o médico, a data, o procedimento e uma observação para a receção, com os botões para ver, editar, recusar e agendar.</li>
+        </ul>
+        
+        </div>
+      </article>
+      <article class="persona">
+        <span class="persona-role">Médico dentista</span>
+        <h3>Como registo o diagnóstico, e onde ficam as radiografias?</h3>
+        <div class="persona-body">
+        <div class="win" role="img" aria-label="Ecrã de um excerto do odontograma: os dentes 17 a 21 da arcada superior, vistos de frente e por oclusal, com os dentes assinalados e o número de registos de cada um">
+          <div class="win-bar"><span class="crumb">Odontograma</span></div>
+          <div class="win-fit" style="--ch:calc(61.066px + 16cqw);--fw:calc(var(--ch) * 1078 / 536)"><div class="crop" style="--W:2880;--H:1662;--x0:680;--y0:520;--w0:1078;--h0:536"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1662"><img src="img/odontogram-1x.webp" srcset="img/odontogram-1x.webp 1x, img/odontogram-2x.webp 2x" width="1066" height="615" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+        </div>
+        <ul class="ticks">
+          <li><strong>Odontograma</strong> com os dentes assinalados e o número de registos de cada um.</li>
+        </ul>
+        <a class="link" href="#imagem-e-diagnostico">Imagem e diagnóstico, a resposta completa</a>
+        </div>
+      </article>
+      <article class="persona">
+        <span class="persona-role">Direção da clínica</span>
+        <h3>Como vejo o estado das minhas clínicas?</h3>
+        <div class="persona-body">
+        <div class="win" role="img" aria-label="Ecrã do painel de administração do proprietário: a saúde das clínicas, com uma clínica saudável e duas em observação, e o que requer atenção, a taxa de faltas de uma delas">
+          <div class="win-bar"><span class="crumb">Painel de administração</span></div>
+          <div class="win-fit owner-health"><div class="crop" style="--W:2880;--H:2480;--x0:120;--y0:890;--w0:2714;--h0:830"><span class="win-shot shot-box" style="aspect-ratio:2880 / 2480"><img src="img/owner-dashboard-1x.webp" srcset="img/owner-dashboard-1x.webp 1x, img/owner-dashboard-2x.webp 2x" width="1637" height="932" alt="" loading="lazy" decoding="async" style="left:3.9236%;top:35.6048%;width:94.7222%;height:62.621%"></span></div></div>
+        </div>
+        <ul class="ticks">
+          <li><strong>Painel entre clínicas:</strong> a saúde das clínicas e o que requer atenção.</li>
+        </ul>
+        
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="imagem-resposta" aria-labelledby="img-inline-title" data-img-inline="">
+  <div class="wrap">
+    <div class="split">
+      <div class="stack">
+        <h2 id="img-inline-title">Radiografias e programas de imagem: a resposta curta</h2>
+        <p class="lead">O MetaSmile não é um visualizador de imagem e não guarda radiografias. Na consulta, o botão Abrir RX abre o paciente atual no programa de imagem da própria clínica, através de um agente local instalado em cada PC Windows. As imagens ficam nesse programa.</p>
+        
+        
+      </div>
+      <div class="stack">
+        <div class="flow" data-flow="">
+          <svg class="flow-line" viewBox="0 0 100 2" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1H100" vector-effect="non-scaling-stroke"></path></svg>
+          <div class="flow-node"><span class="glow" aria-hidden="true"></span><small>No PC Windows</small><strong>Agente local</strong><span class="chip chip-ok">Agente em execução</span></div>
+          <div class="flow-node"><span class="glow" aria-hidden="true"></span><small>Na consulta</small><strong>Abrir RX</strong><span class="wbtn" style="justify-self:start">Abrir RX</span></div>
+          <div class="flow-node"><span class="glow" aria-hidden="true"></span><small>Programa da clínica</small><strong>Mesmo paciente</strong><span class="chip chip-line">As imagens ficam aqui</span></div>
+        </div>
+        
+        
+        <div class="cta-row">
+          <a class="link" href="#imagem-e-diagnostico">Resposta completa sobre imagem e diagnóstico</a>
+          
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<section class="band band-tint" id="um-dia-na-clinica" aria-labelledby="day-title" data-day="">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="day-title">Um dia na clínica, ecrã a ecrã</h2>
+      <p class="lead">A consulta de um paciente na app da clínica, da marcação à conta.</p>
+    </div>
+    <div class="day-viewport">
+      <div class="day-track">
+        <article class="day-step">
+          <span class="day-num">1. Marcação</span>
+          <div class="win" role="img" aria-label="Ecrã do assistente de nova marcação, no passo da data e da hora, com o aviso de sala na capacidade máxima">
+            <div class="win-bar"><span class="crumb">Nova marcação</span></div>
+            <div class="win-fit" style="--ch:214.453px;--fw:calc(var(--ch) * 1160 / 630)"><div class="crop" style="--W:1200;--H:1268;--x0:20;--y0:110;--w0:1160;--h0:630"><span class="win-shot shot-box" style="aspect-ratio:1200 / 1268"><img src="img/new-appointment-time-1x.webp" srcset="img/new-appointment-time-1x.webp 1x, img/new-appointment-time-2x.webp 2x" width="858" height="907" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+          </div>
+          <ul class="ticks">
+            <li>Assistente de nova marcação, com o aviso de sala na capacidade máxima.</li>
+          </ul>
+        </article>
+        <article class="day-step">
+          <span class="day-num">2. Consentimentos</span>
+          <div class="win" role="img" aria-label="Ecrã do aviso ao iniciar a consulta: o consentimento para a cirurgia de implante ainda por assinar, com as opções de o paciente assinar agora, cancelar ou iniciar na mesma">
+            <div class="win-bar"><span class="crumb">Aviso no início da consulta</span></div>
+            <div class="win-fit" style="--ch:209.453px;--fw:calc(var(--ch) * 1212 / 676)"><div class="crop" style="--W:1240;--H:704;--x0:14;--y0:16;--w0:1212;--h0:676"><span class="win-shot shot-box" style="aspect-ratio:1240 / 704"><img src="img/consent-prompt-1x.webp" srcset="img/consent-prompt-1x.webp 1x, img/consent-prompt-2x.webp 2x" width="860" height="488" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+          </div>
+          <ul class="ticks">
+            <li>O procedimento indica o seu formulário de consentimento; a consulta avisa quando falta.</li>
+          </ul>
+        </article>
+        <article class="day-step">
+          <span class="day-num">3. Consulta</span>
+          <div class="win" role="img" aria-label="Ecrã do plano de tratamento na consulta: um tratamento nos dentes 16 e 36, aprovado, e outro no dente 38, a realizar, cada um com o pedido de marcação enviado à receção">
+            <div class="win-bar"><span class="crumb">Plano de tratamento</span></div>
+            <div class="win-fit" style="--ch:209.453px;--fw:calc(var(--ch) * 2115 / 940)"><div class="crop" style="--W:2188;--H:1666;--x0:0;--y0:260;--w0:2115;--h0:940"><span class="win-shot shot-box" style="aspect-ratio:2188 / 1666"><img src="img/consultation-treatment-plan-1x.webp" srcset="img/consultation-treatment-plan-1x.webp 1x, img/consultation-treatment-plan-2x.webp 2x" width="668" height="509" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+          </div>
+          <ul class="ticks">
+            <li>Espaço de consulta: diagnósticos, monitorização, plano de tratamento, ficha clínica, marcações e geral.</li>
+            <li>Plano de tratamento por dente, com pedido de marcação enviado à receção.</li>
+          </ul>
+        </article>
+        <article class="day-step">
+          <span class="day-num">4. Orçamento</span>
+          <div class="win" role="img" aria-label="Ecrã de dois orçamentos de uma paciente, com o procedimento, o profissional, o valor e o estado">
+            <div class="win-bar"><span class="crumb">Orçamentos</span></div>
+            <div class="win-fit" style="--ch:209.453px;--fw:calc(var(--ch) * 1830 / 635)"><div class="crop" style="--W:2880;--H:1666;--x0:300;--y0:864;--w0:1830;--h0:635"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1666"><img src="img/patient-estimates-1x.webp" srcset="img/patient-estimates-1x.webp 1x, img/patient-estimates-2x.webp 2x" width="950" height="550" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+          </div>
+          <ul class="ticks">
+            <li>Orçamentos com o procedimento, o profissional, o valor total e o estado.</li>
+          </ul>
+        </article>
+        <article class="day-step">
+          <span class="day-num">5. Depois da consulta</span>
+          <div class="win" role="img" aria-label="Ecrã da página de avaliação da consulta no telemóvel: a clínica, a data e as estrelas para avaliar o tratamento realizado, com um comentário opcional">
+            <div class="win-fit" style="--ch:248px;--fw:calc(var(--ch) * 780 / 757);--bg:#f7f8fa"><div class="crop" style="--W:780;--H:1802;--x0:0;--y0:128;--w0:780;--h0:757"><span class="win-shot shot-box" style="aspect-ratio:780 / 1802"><img src="img/rating-page.webp" width="780" height="1354" alt="" loading="lazy" decoding="async" style="left:0%;top:6.7148%;width:100%;height:75.1387%"></span></div></div>
+          </div>
+          <ul class="ticks">
+            <li>Avaliação da consulta: estrelas e comentário opcional para cada tratamento realizado.</li>
+          </ul>
+        </article>
+      </div>
+      <div class="day-progress" aria-hidden="true"><i></i></div>
+    </div>
+    
+    
+  </div>
+</section>
+
+<section class="band" id="crm" aria-labelledby="crm-title" data-crm="">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="crm-title">Leads e conversas com pacientes, no CRM</h2>
+      <p class="lead">Leads, conversas por WhatsApp, SMS e email e automações de seguimento ficam no CRM. Cada lead tem uma origem: manual, referência, evento, formulário web, código QR, WhatsApp ou o link público de marcação. O calendário do CRM mostra as consultas da clínica, cada paciente tem uma página no CRM e os fluxos podem começar em eventos de leads, consultas, formulários, oportunidades, pacientes e links.</p>
+      <span class="needs"><b>Precisa de:</b> o CRM ativo na clínica.</span>
+    </div>
+    <div class="crm-pair">
+      <div class="win" role="img" aria-label="Ecrã da caixa de entrada do CRM: quatro conversas, por WhatsApp, SMS e email, uma delas uma mensagem de voz, e a conversa aberta de uma paciente por WhatsApp, com um comentário interno, a resposta entregue e uma nova mensagem pronta a enviar">
+        <div class="win-bar"><span class="mark"></span><span class="crumb">Comunicações</span></div>
+        <div class="win-fit crm-inbox"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2720 / 1640"><img src="img/crm-inbox-1x.webp" srcset="img/crm-inbox-1x.webp 1x, img/crm-inbox-2x.webp 2x" width="603" height="364" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+      </div>
+      <div class="win" role="img" aria-label="Ecrã de um fluxo de automação no quadro visual do CRM: quando o estado de uma consulta passa a faltou, espera 24 horas e, conforme uma condição, envia uma mensagem de WhatsApp ou um email de seguimento">
+        <div class="win-bar"><span class="crumb">Seguimento de faltas</span></div>
+        <div class="win-fit crm-flow"><div class="crop" style="--W:2720;--H:2648;--x0:18;--y0:606;--w0:2021;--h0:1905"><span class="win-shot shot-box" style="aspect-ratio:2720 / 2648"><img src="img/crm-workflow-1x.webp" srcset="img/crm-workflow-1x.webp 1x, img/crm-workflow-2x.webp 2x" width="348" height="328" alt="" loading="lazy" decoding="async" style="left:0.4044%;top:22.6208%;width:74.8162%;height:72.4698%"></span></div></div>
+      </div>
+    </div>
+    <ul class="ticks" style="margin-top:var(--sp-6);grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:var(--sp-4) var(--sp-6)">
+      <li><strong>Uma caixa de entrada</strong> para WhatsApp, SMS e email, com comentários internos e mensagens de voz.</li>
+      <li><strong>Fluxos num quadro visual:</strong> quando o estado de uma consulta muda, esperar, decidir e enviar WhatsApp ou email.</li>
+      <li><strong>WhatsApp oficial (Meta).</strong><span class="needs"><b>Precisa de:</b> a conta empresarial de WhatsApp e o número da própria clínica.</span></li>
+      <li><strong>SMS e email.</strong><span class="needs"><b>Precisa de:</b> BulkGate ou Zadarma configurado como canal de SMS do CRM, e o servidor de email da própria clínica.</span></li>
+    </ul>
+    
+    
+  </div>
+</section>
+
+<section class="band band-tint" id="grupos" aria-labelledby="groups-title" data-groups="">
+  <div class="wrap">
+    <div class="split-rev split">
+      <div class="win" role="img" aria-label="Ecrã da tabela de clínicas do painel de administração: três clínicas, cada uma com a pontuação de saúde, o estado e o número de cadeiras">
+        <div class="win-bar"><span class="mark"></span><span class="crumb">Painel de administração</span></div>
+        <div class="win-fit owner-rows"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2880 / 2480"><img src="img/owner-dashboard-1x.webp" srcset="img/owner-dashboard-1x.webp 1x, img/owner-dashboard-2x.webp 2x" width="1637" height="932" alt="" loading="lazy" decoding="async" style="left:3.9236%;top:35.6048%;width:94.7222%;height:62.621%"></span></div></div>
+      </div>
+      <div class="stack">
+        <h2 id="groups-title">Para grupos de clínicas</h2>
+        <p class="lead">O proprietário vê as clínicas do grupo num painel de 7, 30 ou 90 dias, com uma pontuação de saúde por clínica e uma lista do que precisa de atenção. Na app da clínica, o proprietário troca de uma clínica para outra.</p>
+        <ul class="ticks">
+          <li><strong>Tabela de clínicas:</strong> a pontuação de saúde, o estado e as cadeiras de cada clínica.</li>
+        </ul>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="band band-tint" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="faq-title">Perguntas frequentes</h2></div>
+    <div class="faq">
+      
+      <details>
+        <summary>O que vou ver na demonstração?</summary>
+        <div class="ans"><p>Mostramos-lhe o MetaSmile numa demonstração.</p></div>
+      </details>
+      <details>
+        <summary>Por que canais as automações enviam mensagens?</summary>
+        <div class="ans"><p>Os passos de um fluxo no CRM enviam email, SMS ou WhatsApp, pelos canais que a clínica configurou. O WhatsApp usa a conta empresarial oficial da própria clínica.</p></div>
+      </details>
+      <details>
+        <summary>Integra com faturação certificada e com seguradoras?</summary>
+        <div class="ans"><p>Faturação certificada, sim, através da conta GESFaturação da própria clínica. Tabelas de preços das seguradoras, acordos dos pacientes e faturação à seguradora são feitos no MetaSmile.</p></div>
+      </details>
+      
+      
+      
+    </div>
+  </div>
+</section>
+
+<section class="closing" aria-labelledby="closing-title">
+  <div class="wrap band-pad" style="padding-block:var(--sp-9)">
+    <h2 id="closing-title">Veja o MetaSmile numa demonstração</h2>
+    <p class="lead">Peça uma demonstração e mostramos-lhe o MetaSmile.</p>
+    <a class="btn" href="#pedido-demo" data-demo="">Pedir demonstração</a>
+  </div>
+</section>
+</main>
+
+<main class="view" id="app-da-clinica" data-view="app-da-clinica">
+<section class="app-hero" aria-labelledby="app-title">
+  <div class="wrap">
+    <div class="answer">
+      <h1 id="app-title">App da clínica</h1>
+      <p>A app da clínica trata da agenda, da consulta e do registo clínico, dos pacientes e dos formulários, da faturação e das seguradoras, da equipa e da visão do dono da clínica, com layouts para telemóvel e tablet no navegador.</p>
+      <div class="cta-row"><a class="btn" href="#pedido-demo" data-demo="">Pedir demonstração</a></div>
+    </div>
+    
+  </div>
+</section>
+
+<section class="band band-tint" id="agenda" aria-labelledby="agenda-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="agenda-title">Agenda e receção</h2>
+      <p class="lead">A receção marca com a disponibilidade real, com avisos de sobreposição e de capacidade das salas.</p>
+    </div>
+    <div class="comp-row">
+      <div class="comp-copy">
+        <h3>A semana de todos os médicos</h3>
+        <p class="lead">A agenda mostra o dia, a semana ou o mês, por profissional ou por sala, com filtro por estado e pesquisa, dias fechados e tempo bloqueado.</p>
+        <ul class="comp-points">
+          <li>Marcas de primeira consulta e de aniversário nos cartões.</li>
+          <li>Feriados no calendário.</li>
+        </ul>
+      </div>
+      <div class="comp" data-comp="">
+        <div class="win comp-back comp-whole" role="img" aria-label="Ecrã da agenda semanal com as marcações dos quatro médicos de segunda a domingo e um feriado municipal na sexta-feira">
+          <div class="win-bar"><span class="mark"></span><span class="crumb">Agenda: semana</span></div>
+          <div class="crop" style="--W:2880;--H:1522;--h0:1514"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1522"><img src="img/agenda-week.webp" width="2880" height="1521" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:99.9343%"></span></div>
+        </div>
+        <figure class="comp-front" style="--W:2880;--H:1522;--x0:655;--y0:318;--w0:1080;--h0:726;--s:0.55;--nx:1015;--ny:318;--nw:720;--nh:726">
+          <figcaption class="comp-chip">Primeira consulta e aniversário</figcaption>
+          <div class="win" role="img" aria-label="Pormenor da mesma agenda: de terça a quinta-feira, das 9:00 às 12:00, com as marcas de primeira consulta e de aniversário nos cartões"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1522"><img src="img/agenda-week.webp" width="2880" height="1521" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:99.9343%"></span></div></div>
+        </figure>
+      </div>
+    </div>
+    <div class="comp-row comp-row--flip">
+      <div class="comp-copy">
+        <h3>Um médico, ou o dia por profissional</h3>
+        <p class="lead">A mesma agenda filtrada por um profissional, ou o dia com uma coluna para cada um, lado a lado.</p>
+      </div>
+      <div class="comp" data-comp="">
+        <div class="win comp-back comp-whole" role="img" aria-label="Ecrã da agenda de um dia com uma coluna para cada um dos quatro médicos">
+          <div class="win-bar"><span class="mark"></span><span class="crumb">Agenda: dia, por profissional</span></div>
+          <span class="win-shot shot-box" style="aspect-ratio:2880 / 1514"><img src="img/agenda-day-doctors-1x.webp" srcset="img/agenda-day-doctors-1x.webp 1x, img/agenda-day-doctors-2x.webp 2x" width="668" height="351" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span>
+        </div>
+        <figure class="comp-front" style="--W:2880;--H:1432;--x0:290;--y0:318;--w0:1090;--h0:730;--s:0.55;--nx:290;--ny:318;--nw:730;--nh:730">
+          <figcaption class="comp-chip">Semana de um médico</figcaption>
+          <div class="win" role="img" aria-label="Pormenor da agenda semanal filtrada por uma médica: de segunda a quarta-feira, das 9:00 às 12:00, com duas primeiras consultas"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1432"><img src="img/agenda-week-one-doctor.webp" width="1103" height="744" alt="" loading="lazy" decoding="async" style="left:9.8264%;top:21.7179%;width:38.2986%;height:51.9553%"></span></div></div>
+        </figure>
+      </div>
+    </div>
+    <div class="comp-row">
+      <div class="comp-copy">
+        <h3>Nova marcação</h3>
+        <p class="lead">Marcar passa por um assistente que mostra a disponibilidade real e avisa de marcações sobrepostas. O acordo da seguradora escolhe-se na marcação.</p>
+        <ul class="comp-points">
+          <li>As horas em que a sala já está cheia ficam assinaladas.</li>
+        </ul>
+      </div>
+      <div class="comp" data-comp="">
+        <div class="comp-dialog comp-back" style="--W:1200;--H:1268;--x0:2;--y0:2;--w0:1196;--h0:1264;--s:0.42;--r:46" role="img" aria-label="Ecrã do assistente de nova marcação, no passo da data e da hora, com o aviso de sala na capacidade máxima"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:1200 / 1268"><img src="img/new-appointment-time-1x.webp" srcset="img/new-appointment-time-1x.webp 1x, img/new-appointment-time-2x.webp 2x" width="858" height="907" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+        <figure class="comp-front" style="--W:2880;--H:1658;--x0:1440;--y0:470;--w0:495;--h0:570;--s:0.6;--drop:200px;--nx:1440;--ny:470;--nw:490;--nh:560">
+          <figcaption class="comp-chip">Horas com a sala cheia</figcaption>
+          <div class="win" role="img" aria-label="Pormenor da lista de horas do assistente, com duas horas assinaladas como sala cheia"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1658"><img src="img/new-appointment-hours.webp" width="508" height="584" alt="" loading="lazy" decoding="async" style="left:49.7569%;top:27.9252%;width:17.6389%;height:35.2232%"></span></div></div>
+        </figure>
+      </div>
+    </div>
+    <div class="comp-row comp-row--flip">
+      <div class="comp-copy">
+        <h3>Lista de espera</h3>
+        <p class="lead">Cada paciente em espera fica com o médico e o período que prefere.</p>
+      </div>
+      <div class="comp" data-comp="">
+        <div class="comp-dialog comp-front" style="--W:2880;--H:1752;--x0:642;--y0:50;--w0:1596;--h0:1604;--s:0.4;--r:46;--drop:0px;--nx:672;--ny:86;--nw:990;--nh:1404" role="img" aria-label="Ecrã da lista de espera, com seis pacientes, o profissional e o período preferidos de cada um"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1752"><img src="img/waiting-list.webp" width="1609" height="1617" alt="" loading="lazy" decoding="async" style="left:22.0486%;top:2.4543%;width:55.8681%;height:92.2945%"></span></div></div>
+      </div>
+    </div>
+    <div class="comp-row">
+      <div class="comp-copy">
+        <h3>Pedidos de marcação</h3>
+        <p class="lead">Os pedidos de marcação que o médico faz a partir do plano de tratamento chegam à receção numa lista, e os pedidos de marcação online dos pacientes noutro separador.</p>
+        <ul class="comp-points">
+          <li>A receção vê, edita, recusa ou agenda cada pedido.</li>
+        </ul>
+      </div>
+      <div class="comp" data-comp="">
+        <div class="win comp-back comp-whole" role="img" aria-label="Ecrã dos pedidos de marcação feitos pelos médicos, com dois pedidos pendentes, cada um com o paciente, o médico, a data pedida, o procedimento e uma observação">
+          <div class="win-bar"><span class="mark"></span><span class="crumb">Agenda: pedidos de marcação</span></div>
+          <span class="win-shot shot-box" style="aspect-ratio:2880 / 1666"><img src="img/booking-requests.webp" width="2880" height="1666" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span>
+        </div>
+        <figure class="comp-front" style="--W:2880;--H:1666;--x0:240;--y0:767;--w0:854;--h0:483;--s:0.55">
+          <figcaption class="comp-chip">Procedimento e observação</figcaption>
+          <div class="win" role="img" aria-label="Pormenor de um pedido pendente: o procedimento, a observação para a receção e o botão para agendar"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1666"><img src="img/booking-requests.webp" width="2880" height="1666" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="consulta" aria-labelledby="consult-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="consult-title">Consulta e registo clínico</h2>
+      <p class="lead">O médico regista os diagnósticos por dente e por face, planeia o tratamento e faz o orçamento, no mesmo espaço de consulta.</p>
+    </div>
+    <div class="comp-row comp-row--flip">
+      <div class="comp-copy">
+        <h3>O espaço de consulta</h3>
+        <p class="lead">Diagnósticos, monitorização, plano de tratamento, ficha clínica, marcações e geral, em separadores da mesma consulta.</p>
+        <ul class="comp-points">
+          <li>Odontograma com diagnósticos, monitorização e procedimentos por dente, dia a dia.</li>
+        </ul>
+      </div>
+      <div class="comp" data-comp="">
+        <div class="win comp-back comp-whole" role="img" aria-label="Ecrã do odontograma da paciente, com vários dentes assinalados e os filtros de diagnósticos, monitorização e procedimentos">
+          <div class="win-bar"><span class="mark"></span><span class="crumb">Odontograma</span></div>
+          <span class="win-shot shot-box" style="aspect-ratio:2880 / 1662"><img src="img/odontogram-1x.webp" srcset="img/odontogram-1x.webp 1x, img/odontogram-2x.webp 2x" width="1066" height="615" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span>
+        </div>
+        <figure class="comp-front" style="--W:2148;--H:1658;--x0:21;--y0:230;--w0:1100;--h0:740;--s:0.5;--nx:590;--ny:520;--nw:560;--nh:450">
+          <figcaption class="comp-chip">Diagnósticos por dente</figcaption>
+          <div class="win" role="img" aria-label="Pormenor do separador de diagnósticos da consulta: duas lesões de cárie, nos dentes 36 e 16, com a médica que as registou"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2148 / 1658"><img src="img/consultation-diagnoses.webp" width="1142" height="753" alt="" loading="lazy" decoding="async" style="left:0.6983%;top:13.5103%;width:53.1657%;height:45.4162%"></span></div></div>
+        </figure>
+      </div>
+    </div>
+    <div class="comp-row">
+      <div class="comp-copy">
+        <h3>Periodontograma</h3>
+        <p class="lead">O periodontograma regista a profundidade de sondagem, a hemorragia, a placa e a supuração.</p>
+        <ul class="comp-points">
+          <li>Com os valores de resumo do exame.</li>
+        </ul>
+      </div>
+      <div class="comp" data-comp="">
+        <div class="win comp-back comp-whole" role="img" aria-label="Ecrã do periodontograma da arcada superior, face vestibular, com a tabela de sondagem dente a dente e o gráfico">
+          <div class="win-bar"><span class="mark"></span><span class="crumb">Periodontograma</span></div>
+          <span class="win-shot shot-box" style="aspect-ratio:2880 / 1156"><img src="img/periodontal-chart.webp" width="2880" height="1156" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span>
+        </div>
+        <figure class="comp-front" style="--W:2880;--H:1156;--x0:250;--y0:252;--w0:1012;--h0:447;--s:0.55;--nx:250;--ny:252;--nw:740;--nh:447">
+          <figcaption class="comp-chip" style="top:-9px">Sondagem, hemorragia e placa</figcaption>
+          <div class="win" role="img" aria-label="Pormenor da tabela do periodontograma, dos dentes 18 a 14: mobilidade, hemorragia, supuração, placa, margem gengival, sondagem e nível de inserção, com hemorragia e placa no dente 16"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1156"><img src="img/periodontal-chart.webp" width="2880" height="1156" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+        </figure>
+      </div>
+    </div>
+    <div class="comp-row comp-row--flip">
+      <div class="comp-copy">
+        <h3>Achados em monitorização</h3>
+        <p class="lead">Cada achado fica em monitorização, com a gravidade e o prazo de revisão, e pode passar a diagnóstico.</p>
+      </div>
+      <div class="comp" data-comp="">
+        <div class="win comp-back comp-whole" role="img" aria-label="Ecrã da monitorização da paciente, com os achados por dente, a gravidade, o prazo de revisão e o estado">
+          <div class="win-bar"><span class="mark"></span><span class="crumb">Monitorização</span></div>
+          <span class="win-shot shot-box" style="aspect-ratio:2880 / 1294"><img src="img/monitoring.webp" width="2880" height="1294" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span>
+        </div>
+        <figure class="comp-front" style="--W:2880;--H:1294;--x0:530;--y0:176;--w0:1070;--h0:409;--s:0.55;--nx:720;--ny:176;--nw:880;--nh:409">
+          <figcaption class="comp-chip">Gravidade e prazo de revisão</figcaption>
+          <div class="win" role="img" aria-label="Pormenor de dois achados em monitorização: desgaste dentário no 47, moderado, a rever em 3 meses, e fratura coronária no 21, ligeiro, a rever em 6 meses"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1294"><img src="img/monitoring.webp" width="2880" height="1294" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+        </figure>
+      </div>
+    </div>
+    <div class="comp-row">
+      <div class="comp-copy">
+        <h3>Plano de tratamento e pedido à receção</h3>
+        <p class="lead">O plano de tratamento fica por dente, e o pedido de marcação segue da consulta para a receção.</p>
+      </div>
+      <div class="comp" data-comp="">
+        <div class="win comp-back comp-whole" role="img" aria-label="Ecrã do plano de tratamento na consulta, com um tratamento aprovado e outro a realizar, ambos já pedidos à receção">
+          <div class="win-bar"><span class="mark"></span><span class="crumb">Consulta: plano de tratamento</span></div>
+          <span class="win-shot shot-box" style="aspect-ratio:2188 / 1666"><img src="img/consultation-treatment-plan-1x.webp" srcset="img/consultation-treatment-plan-1x.webp 1x, img/consultation-treatment-plan-2x.webp 2x" width="668" height="509" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span>
+        </div>
+        <figure class="comp-front" style="--W:2736;--H:1200;--x0:760;--y0:300;--w0:1170;--h0:650;--s:0.5;--nx:760;--ny:300;--nw:720;--nh:600">
+          <figcaption class="comp-chip">Pedido de marcação à receção</figcaption>
+          <div class="win" role="img" aria-label="Pormenor da janela de pedido de marcação: dois procedimentos, a data, a hora e uma observação para a receção"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2736 / 1200"><img src="img/booking-request-dialog.webp" width="1183" height="663" alt="" loading="lazy" decoding="async" style="left:27.5219%;top:24.4167%;width:43.2383%;height:55.25%"></span></div></div>
+        </figure>
+      </div>
+    </div>
+    <div class="comp-row comp-row--flip">
+      <div class="comp-copy">
+        <h3>Orçamentos</h3>
+        <p class="lead">Orçamentos por dente e por face, com os preços da tabela da clínica ou da tabela de uma seguradora. Um orçamento assinado fica só de leitura.</p>
+        <ul class="comp-points">
+          <li>O estado e o valor total de cada orçamento.</li>
+        </ul>
+      </div>
+      <div class="comp" data-comp="">
+        <div class="win comp-back comp-whole" role="img" aria-label="Ecrã dos orçamentos na ficha da paciente, com dois orçamentos pendentes">
+          <div class="win-bar"><span class="mark"></span><span class="crumb">Paciente: orçamentos</span></div>
+          <span class="win-shot shot-box" style="aspect-ratio:2880 / 1666"><img src="img/patient-estimates-1x.webp" srcset="img/patient-estimates-1x.webp 1x, img/patient-estimates-2x.webp 2x" width="950" height="550" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span>
+        </div>
+        <figure class="comp-front" style="--W:2000;--H:1412;--x0:40;--y0:540;--w0:910;--h0:695;--s:0.55;--nx:40;--ny:556;--nw:666;--nh:502">
+          <figcaption class="comp-chip">Dentes e faces do orçamento</figcaption>
+          <div class="win" role="img" aria-label="Pormenor da janela de edição do orçamento: a escolha dos dentes, as faces do dente e o profissional"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2000 / 1412"><img src="img/estimate-editor.webp" width="923" height="708" alt="" loading="lazy" decoding="async" style="left:1.65%;top:37.8187%;width:46.15%;height:50.1416%"></span></div></div>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-tint" id="formularios" aria-labelledby="forms-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="forms-title">Formulários e consentimento</h2>
+      <p class="lead">A clínica cria os seus formulários, e o paciente assina-os num link privado ou presencialmente.</p>
+    </div>
+    <div class="comp-row">
+      <div class="comp-copy">
+        <h3>Aviso no início da consulta</h3>
+        <p class="lead">Ao iniciar a consulta, a app avisa quando o consentimento de um procedimento ainda não está assinado.</p>
+        <ul class="comp-points">
+          <li>Cada procedimento indica o seu formulário de consentimento.</li>
+        </ul>
+      </div>
+      <div class="comp" data-comp="">
+        <div class="comp-dialog comp-front" style="--W:1240;--H:704;--x0:0;--y0:2;--w0:1240;--h0:702;--s:0.5;--r:32;--drop:0px" role="img" aria-label="Ecrã do aviso ao iniciar a consulta: o consentimento para a cirurgia de implante ainda por assinar, com as opções de o paciente assinar agora, cancelar ou iniciar na mesma"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:1240 / 704"><img src="img/consent-prompt-1x.webp" srcset="img/consent-prompt-1x.webp 1x, img/consent-prompt-2x.webp 2x" width="860" height="488" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+      </div>
+    </div>
+    <div class="comp-row comp-row--flip">
+      <div class="comp-copy">
+        <h3>Assinar na clínica e contra-assinar</h3>
+        <p class="lead">O paciente assina presencialmente e, quando o formulário o pede, o médico contra-assina.</p>
+        <ul class="comp-points">
+          <li>A consulta mostra os consentimentos que ainda faltam.</li>
+        </ul>
+      </div>
+      <div class="comp" data-comp="">
+        <div class="win comp-back comp-whole" role="img" aria-label="Ecrã da consulta no separador do plano de tratamento, com a faixa dos consentimentos que a consulta ainda precisa: o consentimento para a cirurgia de implante">
+          <div class="win-bar"><span class="mark"></span><span class="crumb">Consulta: plano de tratamento</span></div>
+          <div class="crop" style="--W:2880;--H:1666;--h0:930"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1666"><img src="img/consultation-consent-banner-1x.webp" srcset="img/consultation-consent-banner-1x.webp 1x, img/consultation-consent-banner-2x.webp 2x" width="668" height="217" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:56.2425%"></span></div>
+        </div>
+        <figure class="comp-front" style="--W:2880;--H:1666;--x0:246;--y0:240;--w0:1126;--h0:368;--s:0.55;--nx:246;--ny:330;--nw:624;--nh:278">
+          <figcaption class="comp-chip">Pronto a contra-assinar</figcaption>
+          <div class="win" role="img" aria-label="Pormenor da faixa de consentimentos: o consentimento do implante, já assinado pela paciente, com o botão para contra-assinar"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1666"><img src="img/consent-countersign.webp" width="1140" height="382" alt="" loading="lazy" decoding="async" style="left:8.2986%;top:13.9856%;width:39.5833%;height:22.9292%"></span></div></div>
+        </figure>
+      </div>
+    </div>
+    <div class="comp-row">
+      <div class="comp-copy">
+        <h3>Os formulários na ficha do paciente</h3>
+        <p class="lead">Os formulários assinados ficam na ficha do paciente, com os que aguardam contra-assinatura no topo.</p>
+        <ul class="comp-points">
+          <li>Respostas e impressão dos formulários assinados, com os dados da contra-assinatura.</li>
+        </ul>
+      </div>
+      <div class="comp" data-comp="">
+        <div class="win comp-back comp-whole" role="img" aria-label="Ecrã dos formulários na ficha da paciente: um formulário de uso de imagem a aguardar contra-assinatura no topo, e os consentimentos do implante e da radiografia contra-assinados">
+          <div class="win-bar"><span class="mark"></span><span class="crumb">Paciente: formulários</span></div>
+          <span class="win-shot shot-box" style="aspect-ratio:2880 / 1666"><img src="img/patient-forms.webp" width="2880" height="1666" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span>
+        </div>
+        <figure class="comp-front" style="--W:2880;--H:1666;--x0:296;--y0:408;--w0:1100;--h0:818;--s:0.55;--nx:296;--ny:408;--nw:828;--nh:818">
+          <figcaption class="comp-chip">Falta a contra-assinatura</figcaption>
+          <div class="win" role="img" aria-label="Pormenor dos formulários da paciente: o uso de imagem a aguardar contra-assinatura e o consentimento do implante já contra-assinado"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1666"><img src="img/patient-forms.webp" width="2880" height="1666" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faturacao" aria-labelledby="billing-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="billing-title">Faturação</h2>
+      <p class="lead">A conta corrente mostra as contas dos pacientes por estado, com os totais.</p>
+    </div>
+    <div class="comp-row comp-row--flip">
+      <div class="comp-copy">
+        <h3>Conta corrente</h3>
+        <p class="lead">Cada conta tem um estado: a faturar, em espera, faturada, paga ou parcialmente paga. Várias contas podem ser marcadas como pagas de uma vez.</p>
+        <ul class="comp-points">
+          <li>Os totais no topo da lista.</li>
+        </ul>
+      </div>
+      <div class="comp" data-comp="">
+        <div class="win comp-back comp-whole" role="img" aria-label="Ecrã da conta corrente do mês, com os totais no topo e quatro contas, duas em espera e duas a faturar">
+          <div class="win-bar"><span class="mark"></span><span class="crumb">Financeiro: conta corrente</span></div>
+          <span class="win-shot shot-box" style="aspect-ratio:2880 / 1658"><img src="img/current-account.webp" width="2880" height="1658" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span>
+        </div>
+        <figure class="comp-front" style="--W:2880;--H:1658;--x0:1800;--y0:585;--w0:1000;--h0:775;--s:0.55;--nx:2290;--ny:585;--nw:510;--nh:775">
+          <figcaption class="comp-chip">Contas em espera</figcaption>
+          <div class="win" role="img" aria-label="Pormenor da conta corrente: o total faturado e o total em espera, e a coluna de estado com uma conta em espera e outra a faturar"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1658"><img src="img/current-account.webp" width="2880" height="1658" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-tint" id="opiniao" aria-labelledby="feedback-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="feedback-title">Opinião dos pacientes</h2>
+      <p class="lead">O paciente avalia a consulta numa página pública, sem iniciar sessão.</p>
+    </div>
+    <div class="comp-row">
+      <div class="comp-copy">
+        <h3>Avaliação da consulta</h3>
+        <p class="lead">Cada consulta realizada pode ser avaliada, a partir de um link ou de um código QR. A clínica vê as opiniões numa página por médico, com filtros e notas.</p>
+        <ul class="comp-points">
+          <li>Estrelas e comentário opcional para cada tratamento e para a consulta no geral.</li>
+        </ul>
+      </div>
+      <div class="comp" data-comp="">
+        <div class="comp-dialog comp-front" style="--W:780;--H:1802;--x0:0;--y0:130;--w0:780;--h0:1338;--s:0.5;--r:32;--drop:0px" role="img" aria-label="Ecrã da página de avaliação no telemóvel: o tratamento realizado na consulta e a experiência geral, com quatro de cinco estrelas"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:780 / 1802"><img src="img/rating-page.webp" width="780" height="1354" alt="" loading="lazy" decoding="async" style="left:0%;top:6.7148%;width:100%;height:75.1387%"></span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closing" aria-labelledby="appclosing-title">
+  <div class="wrap" style="padding-block:var(--sp-9)">
+    <h2 id="appclosing-title">Veja o MetaSmile numa demonstração</h2>
+    <p class="lead">Peça uma demonstração e mostramos-lhe o MetaSmile.</p>
+    <a class="btn" href="#pedido-demo" data-demo="">Pedir demonstração</a>
+  </div>
+</section>
+</main>
+
+<main class="view" id="imagem-e-diagnostico" data-view="imagem-e-diagnostico">
+<section class="img-hero" aria-labelledby="img-title">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="answer">
+        <h1 id="img-title">Imagem e diagnóstico</h1>
+        <p><strong>O MetaSmile não é um visualizador de imagem e não guarda radiografias.</strong></p>
+        <p>Na consulta, o botão Abrir RX abre o paciente atual no programa de imagem da própria clínica, através de um agente local instalado em cada PC Windows. Programa suportado hoje: Carestream CS Imaging 8.</p>
+        
+        
+        <div class="cta-row"><a class="btn" href="#pedido-demo" data-demo="">Pergunte-nos pela sua configuração de imagem</a></div>
+      </div>
+      <div class="rx-stage" data-rx-stage="">
+        <div class="comp">
+          <div class="win comp-back comp-whole" role="img" aria-label="Ecrã da consulta de uma paciente no separador de diagnósticos, com o botão Abrir RX no Carestream ao lado do nome da paciente">
+            <div class="win-bar"><span class="mark"></span><span class="crumb">Consulta: diagnósticos</span></div>
+            <div class="crop" style="--W:2148;--H:1666;--h0:1120"><span class="win-shot shot-box" style="aspect-ratio:2148 / 1666"><img src="img/consultation-open-xray-1x.webp" srcset="img/consultation-open-xray-1x.webp 1x, img/consultation-open-xray-2x.webp 2x" width="620" height="325" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:67.6471%"></span></div>
+          </div>
+          <figure class="comp-front" style="--W:994;--H:236;--w0:994;--s:0.5">
+            <figcaption class="comp-chip">A abrir no Carestream</figcaption>
+            <div class="win" role="img" aria-label="Pormenor do botão A abrir RX no Carestream, com a mensagem da app: o Carestream está a abrir e pode demorar alguns segundos"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:994 / 236"><img src="img/open-xray-opening-1x.webp" srcset="img/open-xray-opening-1x.webp 1x, img/open-xray-opening-2x.webp 2x" width="858" height="204" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+          </figure>
+        </div>
+        <ol class="rx-steps">
+          <li><span class="n">1</span>Na consulta, o médico carrega em Abrir RX.</li>
+          <li><span class="n">2</span>O MetaSmile Agent, no PC da clínica, passa o paciente ao programa de imagem.</li>
+          <li><span class="n">3</span>O programa de imagem abre nesse paciente.</li>
+        </ol>
+        <p class="rx-only">A abertura de RX só está disponível em computadores Windows.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-tint" aria-labelledby="progs-title" data-progs="">
+  <div class="wrap">
+    <div class="split">
+      <div class="stack">
+        <h2 id="progs-title">Programas de imagem suportados</h2>
+        <p class="lead">Estes são os programas de imagem com que o MetaSmile funciona hoje. Se usa outro, diga-nos qual.</p>
+      </div>
+      <div class="stack">
+        <ul class="prog-list">
+          <li class="prog">
+            <span class="prog-check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8.5L6.5 12L13 4.5"></path></svg></span>
+            <div><strong>Carestream CS Imaging 8</strong><p class="muted">Abre o paciente a partir da consulta.</p><span class="needs"><b>Precisa de:</b> um PC Windows com o agente local e o programa de imagem da própria clínica, instalado pela clínica.</span></div>
+          </li>
+        </ul>
+        
+        <div><a class="link" href="#pedido-demo" data-demo="">Pedir demonstração</a></div>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<section class="band" aria-labelledby="nots-title" data-nots="">
+  <div class="wrap">
+    <div class="split">
+      <div class="stack">
+        <h2 id="nots-title">O que o MetaSmile não faz</h2>
+        <p class="lead">Para saber em segundos se a sua configuração encaixa.</p>
+      </div>
+      <div class="stack">
+        <ul class="nots">
+          <li>Não captura imagens de sensores nem de aparelhos.</li>
+          <li>Não é um visualizador de imagem e não guarda radiografias.</li>
+          <li>Não tem ligação DICOM, TWAIN nem PACS.</li>
+        </ul>
+        <p>Usa outro programa de imagem? Diga-nos qual.</p>
+        <div><a class="btn" href="#pedido-demo" data-demo="">Diga-nos que programa de imagem usa</a></div>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+
+
+<section class="band" aria-labelledby="exams-title" data-exams="">
+  <div class="wrap">
+    <div class="split-rev split">
+      <div>
+      <div class="win" role="img" aria-label="Ecrã das imagens de um paciente, com duas fotografias de um modelo dentário e a data de cada uma">
+        <div class="win-bar"><span class="mark"></span><span class="crumb">Imagens</span></div>
+        <div class="win-fit ex-images"><div class="crop" style="--W:2588;--H:928;--x0:20;--y0:20;--w0:1468;--h0:890"><span class="win-shot shot-box" style="aspect-ratio:2588 / 928"><img src="img/patient-images-1x.webp" srcset="img/patient-images-1x.webp 1x, img/patient-images-2x.webp 2x" width="525" height="320" alt="" loading="lazy" decoding="async" style="left:0.5023%;top:1.4009%;width:57.2643%;height:97.4138%"></span></div></div>
+      </div>
+      </div>
+      <div class="stack">
+        <h2 id="exams-title">Exames, fotografias e ficheiros no paciente</h2>
+        <p class="lead">Exames em PDF e fotografias ou outras imagens podem ser adicionados, vistos e descarregados na ficha do paciente.</p>
+        <ul class="ticks"><li>As imagens na ficha do paciente.</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-tint" aria-labelledby="record-title" data-record="">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="record-title">Como fica registado o diagnóstico</h2>
+      <p class="lead">Na consulta, o médico regista os diagnósticos por dente e por face, os achados a monitorizar, com gravidade e período de revisão, e as medições periodontais.</p>
+    </div>
+    <div class="pair">
+      <div class="win" role="img" aria-label="Ecrã do odontograma da paciente, com os dentes assinalados nas duas arcadas">
+        <div class="win-bar"><span class="mark"></span><span class="crumb">Odontograma</span></div>
+        <div class="win-fit rec-chart"><div class="crop c-arch"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1662"><img src="img/odontogram-1x.webp" srcset="img/odontogram-1x.webp 1x, img/odontogram-2x.webp 2x" width="1066" height="615" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+      </div>
+      <div class="win" role="img" aria-label="Ecrã do periodontograma, dos dentes 18 a 22: o resumo da face vestibular, a mobilidade, a hemorragia, a supuração, a placa, a margem gengival, a sondagem e o nível de inserção, e o gráfico dos dentes">
+        <div class="win-bar"><span class="crumb">Periodontograma</span></div>
+        <div class="win-fit rec-perio"><div class="crop" style="--W:2880;--H:1156;--x0:236;--y0:168;--w0:1724;--h0:982"><span class="win-shot shot-box" style="aspect-ratio:2880 / 1156"><img src="img/periodontal-chart.webp" width="2880" height="1156" alt="" loading="lazy" decoding="async" style="left:0%;top:0%;width:100%;height:100%"></span></div></div>
+      </div>
+    </div>
+    <ul class="ticks" style="margin-top:var(--sp-6);grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:var(--sp-4) var(--sp-6)">
+      <li><strong>Odontograma</strong> das duas arcadas, com os dentes assinalados e o número de registos de cada um.</li>
+      <li><strong>Periodontograma:</strong> sondagem, hemorragia, supuração e placa por sítio, e o resumo da arcada: PS máx., hemorragia e sítios sondados.</li>
+    </ul>
+  </div>
+</section>
+
+
+
+<section class="band band-tint" aria-labelledby="imgfaq-title">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="imgfaq-title">Perguntas sobre imagem</h2></div>
+    <div class="faq">
+      <details>
+        <summary>O meu programa de imagem é suportado?</summary>
+        <div class="ans"><p>Hoje, o Carestream CS Imaging 8, através do agente local num PC Windows.</p><p>Se o seu programa não está nesta lista, <a href="#pedido-demo" data-demo="">diga-nos qual usa</a>.</p></div>
+      </details>
+      
+    </div>
+    
+  </div>
+</section>
+
+<section class="closing" aria-labelledby="imgclosing-title">
+  <div class="wrap" style="padding-block:var(--sp-9)">
+    <h2 id="imgclosing-title">Peça uma demonstração e diga-nos que programa de imagem usa</h2>
+    <p class="lead">Mostramos-lhe o MetaSmile numa demonstração.</p>
+    <a class="btn" href="#pedido-demo" data-demo="">Pedir demonstração</a>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="stack">
+      <span class="footer-logo"><img src="img/logo-1x.webp" srcset="img/logo-1x.webp 1x, img/logo-2x.webp 2x" width="113" height="24" alt="MetaSmile" loading="lazy" decoding="async"></span>
+      <p>Software para clínicas dentárias: a app da clínica e o CRM.</p>
+    </div>
+    <div>
+      <h3>Contactos</h3>
+      <ul>
+        
+        
+        
+        
+      <li><a href="#pedido-demo" data-demo="">Pedir demonstração</a></li></ul>
+    </div>
+    <div>
+      <h3>Redes sociais</h3>
+      <ul>
+        <li>LinkedIn</li>
+        <li>Instagram</li>
+        <li>Facebook</li>
+      </ul>
+    </div>
+    
+  </div>
+</footer>
+
+<section class="demo" id="pedido-demo" aria-labelledby="demo-title">
+  <div class="wrap">
+    <div class="demo-card" role="document">
+      <button type="button" class="btn btn-sm btn-line demo-close" data-demo-close="" hidden="">Fechar</button>
+      <h2 id="demo-title">Pedir uma demonstração</h2>
+      <p class="muted">Mostramos-lhe o MetaSmile numa demonstração.</p>
+      
+      <form class="demo-form" onsubmit="return false" aria-describedby="demo-title">
+        <label>Nome<input type="text" disabled="" placeholder="Nome e apelido"></label>
+        <label>Clínica<input type="text" disabled="" placeholder="Nome da clínica"></label>
+        <label>Email<input type="text" disabled="" placeholder="email@clinica"></label>
+        <label>Telefone<input type="text" disabled="" placeholder="Número de telefone"></label>
+        <label class="full">Programa de imagem que usa (opcional)<select disabled=""><option>Escolha o programa de imagem</option></select></label>
+        <div class="full"><button type="button" class="btn" disabled="" aria-disabled="true">Enviar pedido</button></div>
+      </form>
+      
+    </div>
+  </div>
+</section>
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

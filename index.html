@@ -34,9 +34,9 @@
     <nav class="nav" aria-label="Menu principal">
       <a href="#inicio" data-nav="inicio">Início</a>
       <a href="#app-da-clinica" data-nav="app-da-clinica">App da clínica</a>
-      
+      <button type="button" class="soon" disabled="">CRM<span class="chip">Em breve</span></button>
       <a href="#imagem-e-diagnostico" data-nav="imagem-e-diagnostico">Imagem e diagnóstico</a>
-      
+      <button type="button" class="soon" disabled="">Contactos<span class="chip">Em breve</span></button>
     </nav>
     <a class="btn btn-sm header-cta" href="#pedido-demo" data-demo="">Pedir demonstração</a>
   </div>
@@ -141,7 +141,7 @@
       <div class="stack">
         <h2 id="img-inline-title">Radiografias e programas de imagem: a resposta curta</h2>
         <p class="lead">O MetaSmile não é um visualizador de imagem e não guarda radiografias. Na consulta, o botão Abrir RX abre o paciente atual no programa de imagem da própria clínica, através de um agente local instalado em cada PC Windows. As imagens ficam nesse programa.</p>
-        
+        <p class="lead">A análise de radiografias por IA vem do Diagnocat, com a conta Diagnocat da própria clínica e um identificador correspondente em cada paciente.</p>
         
       </div>
       <div class="stack">
@@ -151,11 +151,19 @@
           <div class="flow-node"><span class="glow" aria-hidden="true"></span><small>Na consulta</small><strong>Abrir RX</strong><span class="wbtn" style="justify-self:start">Abrir RX</span></div>
           <div class="flow-node"><span class="glow" aria-hidden="true"></span><small>Programa da clínica</small><strong>Mesmo paciente</strong><span class="chip chip-line">As imagens ficam aqui</span></div>
         </div>
-        
+        <ul class="prog-list">
+          <li class="prog">
+            <span class="prog-check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8.5L6.5 12L13 4.5"></path></svg></span>
+            <div><strong>Carestream CS Imaging 8</strong><span class="needs"><b>Precisa de:</b> um PC Windows com o agente local e o programa de imagem da própria clínica, instalado pela clínica.</span></div>
+          </li>
+        <li class="prog">
+            <span class="prog-check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8.5L6.5 12L13 4.5"></path></svg></span>
+            <div><strong>Dentsply Sirona SIDEXIS 4</strong><span class="needs"><b>Precisa de:</b> um PC Windows com o agente local e o programa de imagem da própria clínica, instalado pela clínica.</span></div>
+          </li></ul>
         
         <div class="cta-row">
           <a class="link" href="#imagem-e-diagnostico">Resposta completa sobre imagem e diagnóstico</a>
-          
+          <a class="link" href="#pedido-demo" data-demo="">O seu programa não está na lista? Pergunte-nos</a>
         </div>
       </div>
     </div>
@@ -276,7 +284,25 @@
   </div>
 </section>
 
-
+<section class="band" id="ia" aria-labelledby="ai-title" data-ai-sec="">
+  <div class="wrap">
+    <div class="split">
+      <div class="stack">
+        <h2 id="ai-title">IA na consulta, com os seus limites </h2>
+        <p class="lead">O médico dita; o MetaSmile propõe diagnósticos, tratamentos, monitorização e registo médico, e mostra os avisos. Cada proposta vem assinalada e o médico revê todas: nada fica gravado antes de guardar na consulta, e os avisos nunca são gravados.</p>
+        <blockquote class="dict-quote"><p data-dict="">«Cárie oclusal profunda no 36, para restauração a compósito. Cárie mesial no 25, também a restaurar. O 48 está incluso, vigiar com controlo radiográfico em seis meses. Hoje fiz destartarização completa. Atenção, a doente é alérgica à penicilina.»</p></blockquote>
+        <p>A análise de radiografias por IA é do Diagnocat, não do MetaSmile.</p>
+        
+        <div><a class="link" href="#imagem-e-diagnostico">Como a IA entra no diagnóstico</a></div>
+      </div>
+      <div class="win" role="img" aria-label="Ecrã da revisão do ditado, rever e confirmar: o aviso de alergia à penicilina e os diagnósticos, os tratamentos e a monitorização propostos, cada um assinalado para o médico rever">
+        <div class="win-bar"><span class="mark"></span><span class="crumb">Rever e confirmar</span></div>
+        <div class="win-fit dictation-home"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2556 / 3366"><img src="img/dictation-review-1x.webp" srcset="img/dictation-review-1x.webp 1x, img/dictation-review-2x.webp 2x" width="885" height="336" alt="" loading="lazy" decoding="async" style="left:0%;top:0.6833%;width:100%;height:28.8473%"></span></div></div>
+      </div>
+    </div>
+    
+  </div>
+</section>
 
 <section class="band band-tint" id="faq" aria-labelledby="faq-title">
   <div class="wrap">
@@ -295,9 +321,15 @@
         <summary>Integra com faturação certificada e com seguradoras?</summary>
         <div class="ans"><p>Faturação certificada, sim, através da conta GESFaturação da própria clínica. Tabelas de preços das seguradoras, acordos dos pacientes e faturação à seguradora são feitos no MetaSmile.</p></div>
       </details>
+      <details>
+        <summary>A IA substitui o médico dentista? </summary>
+        <div class="ans"><p>Não. A IA propõe; o médico revê e grava.</p></div>
+      </details>
       
-      
-      
+      <details>
+        <summary>Com que programas de imagem funciona?</summary>
+        <div class="ans"><p>Hoje, com o Carestream CS Imaging 8 e o Dentsply Sirona SIDEXIS 4, através do agente local num PC Windows.</p><p>Se o seu programa não está nesta lista, <a href="#pedido-demo" data-demo="">diga-nos qual usa</a>.</p></div>
+      </details>
     </div>
   </div>
 </section>
@@ -634,8 +666,8 @@
       <div class="answer">
         <h1 id="img-title">Imagem e diagnóstico</h1>
         <p><strong>O MetaSmile não é um visualizador de imagem e não guarda radiografias.</strong></p>
-        <p>Na consulta, o botão Abrir RX abre o paciente atual no programa de imagem da própria clínica, através de um agente local instalado em cada PC Windows. Programa suportado hoje: Carestream CS Imaging 8.</p>
-        
+        <p>Na consulta, o botão Abrir RX abre o paciente atual no programa de imagem da própria clínica, através de um agente local instalado em cada PC Windows. Programas suportados hoje: Carestream CS Imaging 8 e Dentsply Sirona SIDEXIS 4.</p>
+        <p>A análise de radiografias por IA é feita pelo Diagnocat, com a conta Diagnocat da própria clínica e um identificador correspondente em cada paciente.</p>
         
         <div class="cta-row"><a class="btn" href="#pedido-demo" data-demo="">Pergunte-nos pela sua configuração de imagem</a></div>
       </div>
@@ -674,7 +706,10 @@
             <span class="prog-check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8.5L6.5 12L13 4.5"></path></svg></span>
             <div><strong>Carestream CS Imaging 8</strong><p class="muted">Abre o paciente a partir da consulta.</p><span class="needs"><b>Precisa de:</b> um PC Windows com o agente local e o programa de imagem da própria clínica, instalado pela clínica.</span></div>
           </li>
-        </ul>
+        <li class="prog">
+            <span class="prog-check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8.5L6.5 12L13 4.5"></path></svg></span>
+            <div><strong>Dentsply Sirona SIDEXIS 4</strong><p class="muted">Abre o paciente a partir da consulta.</p><span class="needs"><b>Precisa de:</b> um PC Windows com o agente local e o programa de imagem da própria clínica, instalado pela clínica.</span></div>
+          </li></ul>
         
         <div><a class="link" href="#pedido-demo" data-demo="">Pedir demonstração</a></div>
       </div>
@@ -704,7 +739,21 @@
   </div>
 </section>
 
-
+<section class="band band-tint" id="analise-ia-radiografias" aria-labelledby="dxc-title" data-dxc="">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="dxc-title">Análise de radiografias por IA, pelo Diagnocat</h2>
+      <p class="lead">A clínica carrega as imagens no Diagnocat, com a sua própria conta. O MetaSmile lista os relatórios Diagnocat de cada paciente, abre o visualizador do Diagnocat dentro do MetaSmile e importa os achados como diagnósticos, itens do plano de tratamento e perda óssea no periodontograma.</p>
+      
+      <span class="needs"><b>Precisa de:</b> a conta Diagnocat da própria clínica e um identificador externo correspondente em cada paciente.</span>
+      
+      <span class="limit"><b>Limite:</b> o MetaSmile não envia imagens para o Diagnocat.</span>
+    </div>
+    
+    <div class="cta-row" style="margin-top:var(--sp-6)"><a class="link" href="#pedido-demo" data-demo="">Pedir demonstração</a></div>
+    
+  </div>
+</section>
 
 <section class="band" aria-labelledby="exams-title" data-exams="">
   <div class="wrap">
@@ -747,7 +796,24 @@
   </div>
 </section>
 
-
+<section class="band" aria-labelledby="ownai-title" data-ai-sec="">
+  <div class="wrap">
+    <div class="split">
+      <div class="stack">
+        <h2 id="ownai-title">O ditado com IA, na consulta </h2>
+        <p class="lead">O médico dita e o MetaSmile propõe diagnósticos, tratamentos, monitorização e registo médico, e mostra os avisos. O médico revê cada proposta, que vem assinalada; nada fica gravado antes de guardar na consulta, e os avisos são mostrados, nunca gravados.</p>
+        <blockquote class="dict-quote"><p data-dict="">«Cárie oclusal profunda no 36, para restauração a compósito. Cárie mesial no 25, também a restaurar. O 48 está incluso, vigiar com controlo radiográfico em seis meses. Hoje fiz destartarização completa. Atenção, a doente é alérgica à penicilina.»</p></blockquote>
+        <p>É uma função diferente da análise de radiografias, que é do Diagnocat.</p>
+        
+      </div>
+      <div class="win" role="img" aria-label="Ecrã da revisão do ditado, rever e confirmar: o aviso de alergia à penicilina e os diagnósticos, os tratamentos, a monitorização e o registo médico propostos, cada um assinalado para o médico rever">
+        <div class="win-bar"><span class="mark"></span><span class="crumb">Rever e confirmar</span></div>
+        <div class="win-fit dictation-rec"><div class="crop"><span class="win-shot shot-box" style="aspect-ratio:2556 / 3366"><img src="img/dictation-review-1x.webp" srcset="img/dictation-review-1x.webp 1x, img/dictation-review-2x.webp 2x" width="885" height="336" alt="" loading="lazy" decoding="async" style="left:0%;top:0.6833%;width:100%;height:28.8473%"></span></div></div>
+      </div>
+    </div>
+    
+  </div>
+</section>
 
 <section class="band band-tint" aria-labelledby="imgfaq-title">
   <div class="wrap">
@@ -755,9 +821,12 @@
     <div class="faq">
       <details>
         <summary>O meu programa de imagem é suportado?</summary>
-        <div class="ans"><p>Hoje, o Carestream CS Imaging 8, através do agente local num PC Windows.</p><p>Se o seu programa não está nesta lista, <a href="#pedido-demo" data-demo="">diga-nos qual usa</a>.</p></div>
+        <div class="ans"><p>Hoje, o Carestream CS Imaging 8 e o Dentsply Sirona SIDEXIS 4, através do agente local num PC Windows.</p><p>Se o seu programa não está nesta lista, <a href="#pedido-demo" data-demo="">diga-nos qual usa</a>.</p></div>
       </details>
-      
+      <details>
+        <summary>A IA faz diagnósticos? </summary>
+        <div class="ans"><p>A IA propõe; o médico revê e grava.</p></div>
+      </details>
     </div>
     
   </div>
